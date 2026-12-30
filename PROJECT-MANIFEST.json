@@ -1,0 +1,18 @@
+{
+  "version": "2.4.6",
+  "runtime": "Go",
+  "frameworks": [
+    "Bubble Tea",
+    "Bubbles",
+    "Lip Gloss"
+  ],
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "public_preview": "synthetic offline data only",
+  "privacy_policy": "docs/PRIVACY.md",
+  "personal_deployment_records_included": false,
+  "original_reference_images_included": false,
+  "private_backups_included": false
+}

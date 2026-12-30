@@ -1,0 +1,25 @@
+[Unit]
+Description=Mihomo TUI native Go traffic and profile collector
+After=network-online.target mihomo.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+UMask=0077
+ExecStart=@RELEASE@/mihomo-menu-native collect
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=300
+StateDirectory=mihomo-tui
+StateDirectoryMode=0700
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/mihomo-tui /etc/mihomo /var/lib/mihomo /var/lib/mihomo-menu /run/lock
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

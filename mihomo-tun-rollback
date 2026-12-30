@@ -1,0 +1,4 @@
+#!/usr/bin/python3
+from mihomo_tun import timer_main
+
+raise SystemExit(timer_main())

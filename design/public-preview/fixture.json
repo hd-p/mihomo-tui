@@ -1,0 +1,1016 @@
+{
+  "origin": "Synthetic demonstration; no device, account or network data",
+  "core": {
+    "active": true,
+    "state": "active"
+  },
+  "api": {
+    "status": "connected"
+  },
+  "settings": {
+    "language": "zh",
+    "theme": "dark",
+    "glyph_mode": "unicode",
+    "color_mode": "auto",
+    "refresh_seconds": 2,
+    "mixed_port": 7890,
+    "test_timeout_ms": 5000,
+    "sample_seconds": 10,
+    "retention_days": 30
+  },
+  "mode": "rule",
+  "group": "PROXY",
+  "groups": [
+    {
+      "name": "PROXY",
+      "type": "Selector",
+      "now": "新加坡·演示C",
+      "manual": true,
+      "all": [
+        "香港·演示A",
+        "香港·演示B",
+        "香港·演示C",
+        "日本·演示A",
+        "日本·演示B",
+        "日本·演示C",
+        "新加坡·演示A",
+        "新加坡·演示B",
+        "新加坡·演示C",
+        "美国·演示A",
+        "美国·演示B",
+        "美国·演示C",
+        "德国·演示A",
+        "德国·演示B",
+        "德国·演示C"
+      ]
+    },
+    {
+      "name": "AUTO",
+      "type": "URLTest",
+      "now": "日本·演示A",
+      "manual": false,
+      "all": [
+        "香港·演示A",
+        "香港·演示B",
+        "香港·演示C",
+        "日本·演示A",
+        "日本·演示B",
+        "日本·演示C"
+      ]
+    },
+    {
+      "name": "MEDIA",
+      "type": "Selector",
+      "now": "德国·演示A",
+      "manual": true,
+      "all": [
+        "美国·演示A",
+        "美国·演示B",
+        "美国·演示C",
+        "德国·演示A",
+        "德国·演示B",
+        "德国·演示C"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "香港·演示A",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 55,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "HK",
+        "city": "Hong Kong",
+        "longitude": 114.17,
+        "latitude": 22.32,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "香港·演示B",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 102,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "HK",
+        "city": "Hong Kong",
+        "longitude": 114.17,
+        "latitude": 22.32,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "香港·演示C",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 149,
+      "selected": false
+    },
+    {
+      "name": "日本·演示A",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 196,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "JP",
+        "city": "Tokyo",
+        "longitude": 139.69,
+        "latitude": 35.68,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "日本·演示B",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 243,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "JP",
+        "city": "Tokyo",
+        "longitude": 139.69,
+        "latitude": 35.68,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "日本·演示C",
+      "type": "Trojan",
+      "status": "timeout",
+      "delay": null,
+      "selected": false
+    },
+    {
+      "name": "新加坡·演示A",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 337,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "SG",
+        "city": "Singapore",
+        "longitude": 103.85,
+        "latitude": 1.29,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "新加坡·演示B",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 384,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "SG",
+        "city": "Singapore",
+        "longitude": 103.85,
+        "latitude": 1.29,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "新加坡·演示C",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 431,
+      "selected": true
+    },
+    {
+      "name": "美国·演示A",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 478,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "US",
+        "city": "Los Angeles",
+        "longitude": -118.24,
+        "latitude": 34.05,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "美国·演示B",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 525,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "US",
+        "city": "Los Angeles",
+        "longitude": -118.24,
+        "latitude": 34.05,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "美国·演示C",
+      "type": "Trojan",
+      "status": "timeout",
+      "delay": null,
+      "selected": false
+    },
+    {
+      "name": "德国·演示A",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 619,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "DE",
+        "city": "Frankfurt",
+        "longitude": 8.68,
+        "latitude": 50.11,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "德国·演示B",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 666,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "DE",
+        "city": "Frankfurt",
+        "longitude": 8.68,
+        "latitude": 50.11,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "德国·演示C",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 713,
+      "selected": false
+    }
+  ],
+  "all_nodes": [
+    {
+      "name": "香港·演示A",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 55,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "HK",
+        "city": "Hong Kong",
+        "longitude": 114.17,
+        "latitude": 22.32,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "香港·演示B",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 102,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "HK",
+        "city": "Hong Kong",
+        "longitude": 114.17,
+        "latitude": 22.32,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "香港·演示C",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 149,
+      "selected": false
+    },
+    {
+      "name": "日本·演示A",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 196,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "JP",
+        "city": "Tokyo",
+        "longitude": 139.69,
+        "latitude": 35.68,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "日本·演示B",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 243,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "JP",
+        "city": "Tokyo",
+        "longitude": 139.69,
+        "latitude": 35.68,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "日本·演示C",
+      "type": "Trojan",
+      "status": "timeout",
+      "delay": null,
+      "selected": false
+    },
+    {
+      "name": "新加坡·演示A",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 337,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "SG",
+        "city": "Singapore",
+        "longitude": 103.85,
+        "latitude": 1.29,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "新加坡·演示B",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 384,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "SG",
+        "city": "Singapore",
+        "longitude": 103.85,
+        "latitude": 1.29,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "新加坡·演示C",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 431,
+      "selected": true
+    },
+    {
+      "name": "美国·演示A",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 478,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "US",
+        "city": "Los Angeles",
+        "longitude": -118.24,
+        "latitude": 34.05,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "美国·演示B",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 525,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "US",
+        "city": "Los Angeles",
+        "longitude": -118.24,
+        "latitude": 34.05,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "美国·演示C",
+      "type": "Trojan",
+      "status": "timeout",
+      "delay": null,
+      "selected": false
+    },
+    {
+      "name": "德国·演示A",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 619,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "DE",
+        "city": "Frankfurt",
+        "longitude": 8.68,
+        "latitude": 50.11,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "德国·演示B",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 666,
+      "selected": false,
+      "location": {
+        "source": "ip-offline",
+        "status": "located",
+        "country_code": "DE",
+        "city": "Frankfurt",
+        "longitude": 8.68,
+        "latitude": 50.11,
+        "precision": "city"
+      }
+    },
+    {
+      "name": "德国·演示C",
+      "type": "Trojan",
+      "status": "available",
+      "delay": 713,
+      "selected": false
+    }
+  ],
+  "selected": "新加坡·演示C",
+  "system_proxy": {
+    "available": true,
+    "enabled": true,
+    "managed": true,
+    "mode": "manual",
+    "port": 7890
+  },
+  "tun": {
+    "enabled": false,
+    "available": true,
+    "pending": false,
+    "remaining": 0
+  },
+  "lan": {
+    "enabled": false,
+    "port": 7890
+  },
+  "realtime": {
+    "download": 2300000,
+    "upload": 180000,
+    "trend": [
+      {
+        "timestamp": 0,
+        "upload": 190000,
+        "download": 1900000
+      },
+      {
+        "timestamp": 1,
+        "upload": 237006,
+        "download": 2210834
+      },
+      {
+        "timestamp": 2,
+        "upload": 281090,
+        "download": 2487451
+      },
+      {
+        "timestamp": 3,
+        "upload": 319511,
+        "download": 2699397
+      },
+      {
+        "timestamp": 4,
+        "upload": 349879,
+        "download": 2823341
+      },
+      {
+        "timestamp": 5,
+        "upload": 370307,
+        "download": 2845637
+      },
+      {
+        "timestamp": 6,
+        "upload": 379524,
+        "download": 2763832
+      },
+      {
+        "timestamp": 7,
+        "upload": 376957,
+        "download": 2586931
+      },
+      {
+        "timestamp": 8,
+        "upload": 362766,
+        "download": 2334408
+      },
+      {
+        "timestamp": 9,
+        "upload": 337833,
+        "download": 2034064
+      },
+      {
+        "timestamp": 10,
+        "upload": 303709,
+        "download": 1718960
+      },
+      {
+        "timestamp": 11,
+        "upload": 262515,
+        "download": 1423786
+      },
+      {
+        "timestamp": 12,
+        "upload": 216812,
+        "download": 1181037
+      },
+      {
+        "timestamp": 13,
+        "upload": 169442,
+        "download": 1017436
+      },
+      {
+        "timestamp": 14,
+        "upload": 123351,
+        "download": 950992
+      },
+      {
+        "timestamp": 15,
+        "upload": 81403,
+        "download": 989021
+      },
+      {
+        "timestamp": 16,
+        "upload": 46207,
+        "download": 1127337
+      },
+      {
+        "timestamp": 17,
+        "upload": 19952,
+        "download": 1350711
+      },
+      {
+        "timestamp": 18,
+        "upload": 4269,
+        "download": 1634555
+      },
+      {
+        "timestamp": 19,
+        "upload": 134,
+        "download": 1947620
+      },
+      {
+        "timestamp": 20,
+        "upload": 7804,
+        "download": 2255443
+      },
+      {
+        "timestamp": 21,
+        "upload": 26802,
+        "download": 2524137
+      },
+      {
+        "timestamp": 22,
+        "upload": 55947,
+        "download": 2724122
+      },
+      {
+        "timestamp": 23,
+        "upload": 93426,
+        "download": 2833382
+      },
+      {
+        "timestamp": 24,
+        "upload": 136911,
+        "download": 2839890
+      },
+      {
+        "timestamp": 25,
+        "upload": 183695,
+        "download": 2742929
+      },
+      {
+        "timestamp": 26,
+        "upload": 230872,
+        "download": 2553173
+      },
+      {
+        "timestamp": 27,
+        "upload": 275508,
+        "download": 2291512
+      },
+      {
+        "timestamp": 28,
+        "upload": 314827,
+        "download": 1986751
+      },
+      {
+        "timestamp": 29,
+        "upload": 346385,
+        "download": 1672440
+      },
+      {
+        "timestamp": 30,
+        "upload": 368219,
+        "download": 1383179
+      },
+      {
+        "timestamp": 31,
+        "upload": 378973,
+        "download": 1150814
+      },
+      {
+        "timestamp": 32,
+        "upload": 377978,
+        "download": 1000924
+      },
+      {
+        "timestamp": 33,
+        "upload": 365294,
+        "download": 950009
+      },
+      {
+        "timestamp": 34,
+        "upload": 341712,
+        "download": 1003675
+      },
+      {
+        "timestamp": 35,
+        "upload": 308697,
+        "download": 1156014
+      },
+      {
+        "timestamp": 36,
+        "upload": 268302,
+        "download": 1390255
+      },
+      {
+        "timestamp": 37,
+        "upload": 223039,
+        "download": 1680612
+      },
+      {
+        "timestamp": 38,
+        "upload": 175721,
+        "download": 1995121
+      },
+      {
+        "timestamp": 39,
+        "upload": 129291,
+        "download": 2299158
+      }
+    ]
+  },
+  "profiles": [
+    {
+      "id": "demo-a",
+      "name": "演示配置 A",
+      "active": true,
+      "source": "local",
+      "valid": true,
+      "nodes": 15
+    },
+    {
+      "id": "demo-b",
+      "name": "演示配置 B",
+      "active": false,
+      "source": "local",
+      "valid": true,
+      "nodes": 12
+    }
+  ],
+  "stats": {
+    "date": "2026-01-01",
+    "period": "day",
+    "upload": 180000000,
+    "download": 2600000000,
+    "total": 2780000000,
+    "coverage": 98.5,
+    "sample_seconds": 10,
+    "timeline": [
+      {
+        "timestamp": 0,
+        "upload": 190000,
+        "download": 1900000
+      },
+      {
+        "timestamp": 1,
+        "upload": 237006,
+        "download": 2210834
+      },
+      {
+        "timestamp": 2,
+        "upload": 281090,
+        "download": 2487451
+      },
+      {
+        "timestamp": 3,
+        "upload": 319511,
+        "download": 2699397
+      },
+      {
+        "timestamp": 4,
+        "upload": 349879,
+        "download": 2823341
+      },
+      {
+        "timestamp": 5,
+        "upload": 370307,
+        "download": 2845637
+      },
+      {
+        "timestamp": 6,
+        "upload": 379524,
+        "download": 2763832
+      },
+      {
+        "timestamp": 7,
+        "upload": 376957,
+        "download": 2586931
+      },
+      {
+        "timestamp": 8,
+        "upload": 362766,
+        "download": 2334408
+      },
+      {
+        "timestamp": 9,
+        "upload": 337833,
+        "download": 2034064
+      },
+      {
+        "timestamp": 10,
+        "upload": 303709,
+        "download": 1718960
+      },
+      {
+        "timestamp": 11,
+        "upload": 262515,
+        "download": 1423786
+      },
+      {
+        "timestamp": 12,
+        "upload": 216812,
+        "download": 1181037
+      },
+      {
+        "timestamp": 13,
+        "upload": 169442,
+        "download": 1017436
+      },
+      {
+        "timestamp": 14,
+        "upload": 123351,
+        "download": 950992
+      },
+      {
+        "timestamp": 15,
+        "upload": 81403,
+        "download": 989021
+      },
+      {
+        "timestamp": 16,
+        "upload": 46207,
+        "download": 1127337
+      },
+      {
+        "timestamp": 17,
+        "upload": 19952,
+        "download": 1350711
+      },
+      {
+        "timestamp": 18,
+        "upload": 4269,
+        "download": 1634555
+      },
+      {
+        "timestamp": 19,
+        "upload": 134,
+        "download": 1947620
+      },
+      {
+        "timestamp": 20,
+        "upload": 7804,
+        "download": 2255443
+      },
+      {
+        "timestamp": 21,
+        "upload": 26802,
+        "download": 2524137
+      },
+      {
+        "timestamp": 22,
+        "upload": 55947,
+        "download": 2724122
+      },
+      {
+        "timestamp": 23,
+        "upload": 93426,
+        "download": 2833382
+      },
+      {
+        "timestamp": 24,
+        "upload": 136911,
+        "download": 2839890
+      },
+      {
+        "timestamp": 25,
+        "upload": 183695,
+        "download": 2742929
+      },
+      {
+        "timestamp": 26,
+        "upload": 230872,
+        "download": 2553173
+      },
+      {
+        "timestamp": 27,
+        "upload": 275508,
+        "download": 2291512
+      },
+      {
+        "timestamp": 28,
+        "upload": 314827,
+        "download": 1986751
+      },
+      {
+        "timestamp": 29,
+        "upload": 346385,
+        "download": 1672440
+      },
+      {
+        "timestamp": 30,
+        "upload": 368219,
+        "download": 1383179
+      },
+      {
+        "timestamp": 31,
+        "upload": 378973,
+        "download": 1150814
+      },
+      {
+        "timestamp": 32,
+        "upload": 377978,
+        "download": 1000924
+      },
+      {
+        "timestamp": 33,
+        "upload": 365294,
+        "download": 950009
+      },
+      {
+        "timestamp": 34,
+        "upload": 341712,
+        "download": 1003675
+      },
+      {
+        "timestamp": 35,
+        "upload": 308697,
+        "download": 1156014
+      },
+      {
+        "timestamp": 36,
+        "upload": 268302,
+        "download": 1390255
+      },
+      {
+        "timestamp": 37,
+        "upload": 223039,
+        "download": 1680612
+      },
+      {
+        "timestamp": 38,
+        "upload": 175721,
+        "download": 1995121
+      },
+      {
+        "timestamp": 39,
+        "upload": 129291,
+        "download": 2299158
+      }
+    ],
+    "paths": {
+      "proxy": 2200000000,
+      "direct": 580000000,
+      "unclassified": 0
+    },
+    "rankings": [
+      {
+        "name": "演示应用",
+        "total": 1200000000
+      }
+    ],
+    "rankings_by": {
+      "app": [
+        {
+          "name": "演示应用",
+          "total": 1200000000
+        }
+      ],
+      "domain": [
+        {
+          "name": "example.com",
+          "total": 800000000
+        }
+      ],
+      "node": [
+        {
+          "name": "新加坡·演示C",
+          "total": 2780000000
+        }
+      ]
+    },
+    "applications": [
+      {
+        "name": "演示应用",
+        "upload": 90000000,
+        "download": 1200000000
+      }
+    ],
+    "domains": [
+      {
+        "name": "example.com",
+        "upload": 60000000,
+        "download": 800000000
+      }
+    ],
+    "nodes": [
+      {
+        "name": "新加坡·演示C",
+        "upload": 180000000,
+        "download": 2600000000
+      }
+    ]
+  },
+  "logs": [
+    {
+      "time": "12:00:00",
+      "level": "info",
+      "message": "演示：配置已载入"
+    },
+    {
+      "time": "12:00:02",
+      "level": "info",
+      "message": "演示：节点延迟已更新"
+    },
+    {
+      "time": "12:00:04",
+      "level": "warning",
+      "message": "演示：两个节点测试超时"
+    }
+  ],
+  "diagnostics": {
+    "summary": "演示数据",
+    "logs": [
+      {
+        "time": "12:00:00",
+        "level": "info",
+        "message": "演示：配置已载入"
+      },
+      {
+        "time": "12:00:02",
+        "level": "info",
+        "message": "演示：节点延迟已更新"
+      },
+      {
+        "time": "12:00:04",
+        "level": "warning",
+        "message": "演示：两个节点测试超时"
+      }
+    ]
+  },
+  "preview_navigation": {
+    "focus": "content",
+    "cursor": 1
+  }
+}

@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+set +x
+if [[ -t 0 && -t 1 ]]; then
+  if [[ -z "${TERM:-}" || "$TERM" == dumb ]]; then
+    export TERM=xterm-256color
+  fi
+  export LC_CTYPE=C.UTF-8
+fi
+sudo -v
+release_dir=$(readlink -f /usr/local/libexec/mihomo-tui-current)
+exec sudo -- "$release_dir/mihomo-control.py" "$@"

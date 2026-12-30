@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+set -euo pipefail
+set +x
+
+# Authenticate before accepting the private URL; keep it out of command arguments.
+sudo -v
+if [[ "$(id -u)" == 0 ]]; then
+  printf '%s\n' '请以日常桌面用户运行此命令。' >&2
+  exit 1
+fi
+
+umask 077
+subscription_dir=${HOME:?}/mihomo
+subscription_file=$subscription_dir/subscription-url.txt
+if [[ -L "$subscription_dir" || -L "$subscription_file" ]]; then
+  printf '%s\n' '订阅目录和文件不能是符号链接。' >&2
+  exit 1
+fi
+mkdir -p -- "$subscription_dir"
+chmod 700 -- "$subscription_dir"
+if [[ -e "$subscription_file" && ! -f "$subscription_file" ]]; then
+  printf '%s\n' '订阅链接必须保存在普通文件中。' >&2
+  exit 1
+fi
+if [[ ! -s "$subscription_file" ]]; then
+  printf '%s' '请粘贴 HTTPS 订阅链接（输入隐藏）：' >&2
+  IFS= read -r -s subscription_url
+  printf '\n' >&2
+  if [[ -z "$subscription_url" ]]; then
+    printf '%s\n' '未输入链接，现有配置保持不变。' >&2
+    exit 1
+  fi
+  printf '%s\n' "$subscription_url" > "$subscription_file"
+  unset subscription_url
+fi
+chmod 600 -- "$subscription_file"
+exec sudo -- /usr/local/libexec/mihomo-apply-subscription.py
